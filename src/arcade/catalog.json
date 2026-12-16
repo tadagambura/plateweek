@@ -1,0 +1,134 @@
+{
+  "app": "plateweek",
+  "title": "Kitchen Arcade",
+  "emoji": "🍳",
+  "currency": {
+    "name": "Chef points",
+    "one": "chef point",
+    "emoji": "🍳"
+  },
+  "unlocks": "kitchen decorations and plate designs",
+  "games": [
+    {
+      "id": "trolley-dash",
+      "name": "Trolley Dash",
+      "emoji": "🛒",
+      "mechanic": "catch",
+      "tier": "free",
+      "how": "Catch what's on your list. Dodge the impulse buys.",
+      "teaches": "A list is the easiest way to spend less in a shop.",
+      "seconds": 45,
+      "flagship": true,
+      "pack": {
+        "file": "plateweek/trolley-dash.085f98eaeb.json",
+        "sha256": "085f98eaeb5845354bb1aef75d11bfa95b8c53cbb1d1b72288cf9d93aded77c3",
+        "bytes": 325
+      }
+    },
+    {
+      "id": "aisle-sort",
+      "name": "Aisle Sort",
+      "emoji": "🧺",
+      "mechanic": "sort",
+      "tier": "free",
+      "how": "Which aisle? Sort the shopping fast.",
+      "teaches": "A list in aisle order means one lap of the shop.",
+      "seconds": 45,
+      "pack": {
+        "file": "plateweek/aisle-sort.94086b4eb4.json",
+        "sha256": "94086b4eb487a15323219727883691bbd1527bb6b34ba4a11725529baac60863",
+        "bytes": 481
+      }
+    },
+    {
+      "id": "plate-stack",
+      "name": "Plate Stack",
+      "emoji": "🍽️",
+      "mechanic": "stack",
+      "tier": "free",
+      "how": "Tap to drop each plate on the pile. Keep it steady.",
+      "teaches": "Washing up as you cook keeps the pile small.",
+      "seconds": 45,
+      "pack": {
+        "file": "plateweek/plate-stack.1a065bc154.json",
+        "sha256": "1a065bc15458729194bbb6f109ada90b93f163557b66e366442fb65582debb99",
+        "bytes": 102
+      }
+    },
+    {
+      "id": "label-reader",
+      "name": "Label Reader",
+      "emoji": "🏷️",
+      "mechanic": "quiz",
+      "tier": "arcade",
+      "how": "Use by, best before or freeze it? Read the label right.",
+      "teaches": "Use by is about safety. Best before is about quality.",
+      "seconds": 45,
+      "pack": {
+        "file": "plateweek/label-reader.7988b39027.json",
+        "sha256": "7988b39027c6a512a5302c57c9c5b348237ce26baeabe5fefb23aec02c12cc9c",
+        "bytes": 923
+      }
+    },
+    {
+      "id": "cook-in-order",
+      "name": "Cook in Order",
+      "emoji": "👩‍🍳",
+      "mechanic": "order",
+      "tier": "arcade",
+      "how": "Put the cooking steps in a sensible order.",
+      "teaches": "Reading the recipe first saves the panic later.",
+      "seconds": 45,
+      "pack": {
+        "file": "plateweek/cook-in-order.e2fd53c3ef.json",
+        "sha256": "e2fd53c3ef48b116fdd84466de936ce2b916180fa87c218dd1d58a42c7d21e3c",
+        "bytes": 384
+      }
+    },
+    {
+      "id": "save-or-waste",
+      "name": "Save or Waste?",
+      "emoji": "🥬",
+      "mechanic": "sort",
+      "tier": "arcade",
+      "how": "Eat soon, freeze or compost? Rescue the fridge.",
+      "teaches": "Most tired food still has a job to do.",
+      "seconds": 45,
+      "pack": {
+        "file": "plateweek/save-or-waste.47b8093198.json",
+        "sha256": "47b80931980612a705d843c9f1d6bb4da7c911612af6755f287d8d5513a06188",
+        "bytes": 707
+      }
+    },
+    {
+      "id": "pantry-pairs",
+      "name": "Pantry Pairs",
+      "emoji": "🧂",
+      "mechanic": "memory",
+      "tier": "arcade",
+      "how": "Find the foods that go together.",
+      "teaches": "Classic pairs make easy dinners.",
+      "seconds": 45,
+      "pack": {
+        "file": "plateweek/pantry-pairs.bc9c4ed16c.json",
+        "sha256": "bc9c4ed16ca558c19057a4da1a30057dfacecc63b4280bca9192e390a9bdabc4",
+        "bytes": 188
+      }
+    },
+    {
+      "id": "chefs-memory",
+      "name": "Chef's Memory",
+      "emoji": "🔔",
+      "mechanic": "sequence",
+      "tier": "arcade",
+      "how": "Watch the order come in, then repeat it.",
+      "teaches": "Short lists stick. Long ones need writing down.",
+      "seconds": 45,
+      "pack": {
+        "file": "plateweek/chefs-memory.36df227755.json",
+        "sha256": "36df227755da361315b554a95fd5019b8bd162e6d138fc9d104541aa11f02d83",
+        "bytes": 102
+      }
+    }
+  ]
+}
