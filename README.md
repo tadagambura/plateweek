@@ -80,7 +80,10 @@ Combining ingredients and units across recipes takes care. Avoid nutrition or he
 
 ## Status
 
-Planning. The build spec is in [`docs/SPEC.md`](docs/SPEC.md).
+Version one is built and passes its tests in the web build: weekly planner, meal library, automatic
+shopping list by aisle, weekly cost and budget, copy last week, and the Kitchen Arcade. Meals are
+added to days by tapping, not dragging. Not yet tested on a phone or submitted to a store. The build
+spec is in [`docs/SPEC.md`](docs/SPEC.md).
 
 ---
 

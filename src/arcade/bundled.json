@@ -1,0 +1,34 @@
+{
+ "trolley-dash": {
+  "catcher": "🛒",
+  "good": [
+   {
+    "e": "🥕",
+    "label": "carrots"
+   },
+   {
+    "e": "🥚",
+    "label": "eggs"
+   },
+   {
+    "e": "🍞",
+    "label": "bread"
+   }
+  ],
+  "bad": [
+   {
+    "e": "🎈",
+    "label": "party balloon"
+   },
+   {
+    "e": "🧸",
+    "label": "toy bear"
+   },
+   {
+    "e": "🕯️",
+    "label": "fancy candle"
+   }
+  ],
+  "tip": "Write the list at home, next to the cupboard, so you don't buy what you already have."
+ }
+}
